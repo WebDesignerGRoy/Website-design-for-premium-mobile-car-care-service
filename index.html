@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>KURATOR — Mobile Car Care, Dubai</title>
+<meta name="description" content="KURATOR — premium mobile car care in Dubai. We come to you. One service. One price." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#service">Skip to content</a>
+
+<header id="site-header" class="header">
+  <div class="header__inner">
+    <a href="#top" class="brand">
+      <img style="width: 20%;height: 20%;" src="./assets/KR logo.png" alt="">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#service">SERVICE</a>
+      <a href="#gallery">BEFORE / AFTER</a>
+      <a href="#promise">PROMISE</a>
+    </nav>
+    <a class="btn btn--solid btn--sm nav-cta" href="https://wa.me/971500000000" target="_blank" rel="noopener">BOOK</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-label="KURATOR — your car, taken care of">
+    <img class="hero__img" src="assets/hero-car.jpg" alt="" aria-hidden="true" />
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="display">Your car,<br /><span class="display--bold">taken care of.</span></h1>
+      <p class="lede">We come to you. One service. One price.</p>
+      <a class="btn btn--solid" href="https://wa.me/971500000000" target="_blank" rel="noopener">
+        REQUEST YOUR APPOINTMENT <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" class="section section--center">
+    <p class="reveal eyebrow">THE SERVICE</p>
+    <h2 class="reveal display display--md">KURATOR <span class="display--bold">Signature</span></h2>
+    <p class="reveal lede">Clean like the day you got it.</p>
+    <p class="reveal body">A complete exterior and interior detail performed at your home, office or parking. Done by hand, finished to standard, every time.</p>
+    <div class="reveal price">
+      <span class="eyebrow">FROM</span>
+      <span class="price__num">800</span>
+      <span class="eyebrow">AED</span>
+    </div>
+
+    <div class="reveal disclosure">
+      <button class="disclosure__btn" aria-expanded="false" aria-controls="included">
+        WHAT&rsquo;S INCLUDED <span class="chev" aria-hidden="true">↓</span>
+      </button>
+      <div id="included" class="disclosure__panel" hidden>
+        <ul class="included">
+          <li>Hand wash with pH-neutral shampoo</li>
+          <li>Wheels, tyres and arches degreased</li>
+          <li>Door jambs, sills and fuel cap cleaned</li>
+          <li>Bug, tar and iron fallout removal</li>
+          <li>Clay-bar treatment on paint</li>
+          <li>Hand-applied spray sealant — 4 to 6 weeks of protection</li>
+          <li>Glass cleaned inside and out, streak-free</li>
+          <li>Interior vacuum, dashboard and console wiped down</li>
+          <li>Leather conditioned, plastics dressed (matte finish)</li>
+          <li>Final inspection — every panel checked before we leave</li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="reveal btn btn--outline" href="https://wa.me/971500000000" target="_blank" rel="noopener">
+      REQUEST YOUR APPOINTMENT <span aria-hidden="true">→</span>
+    </a>
+  </section>
+
+  <!-- BEFORE / AFTER -->
+  <section id="gallery" class="ba" aria-label="Before and after">
+    <div class="ba__frame" id="ba">
+      <img class="ba__after" src="assets/after.jpg" alt="Vehicle after KURATOR detailing" />
+      <div class="ba__before-wrap" style="width:50%">
+        <img class="ba__before" src="assets/before.jpg" alt="" aria-hidden="true" />
+      </div>
+      <div class="ba__divider" style="left:50%"></div>
+      <button class="ba__handle" style="left:50%" role="slider"
+        aria-label="Drag to compare before and after"
+        aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M7 4L3 10l4 6M13 4l4 6-4 6" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- PROMISE -->
+  <section id="promise" class="section">
+    <p class="reveal eyebrow">OUR PROMISE</p>
+    <ul class="promise">
+      <li class="reveal"><p class="display display--md">On time. Every time.</p></li>
+      <li class="reveal"><p class="display display--md">Your standards. Our work.</p></li>
+      <li class="reveal"><p class="display display--md">No compromises.</p></li>
+    </ul>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <p class="display display--sm">Ready when you are.</p>
+      <a class="btn btn--outline" href="https://wa.me/971500000000" target="_blank" rel="noopener">
+        REQUEST YOUR APPOINTMENT <span aria-hidden="true">→</span>
+      </a>
+    </div>
+    <div class="footer__meta">
+      <div class="brand">kurator.ae</div>
+      <a href="https://instagram.com/kurator.ae" target="_blank" rel="noopener" class="ig">INSTAGRAM</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="yr"></span> KURATOR — DUBAI</span>
+    <span>MOBILE CAR CARE</span>
+  </div>
+</footer>
+
+<a class="sticky-cta" href="https://wa.me/971500000000" target="_blank" rel="noopener" aria-label="Request appointment on WhatsApp">
+  REQUEST APPOINTMENT <span aria-hidden="true">→</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
